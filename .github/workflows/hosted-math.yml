@@ -27,7 +27,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     env:
-      CAPTURE_REVISION: '36e50a1001185be36b0a63cf01eb301086007e33'
+      CAPTURE_REVISION: 'd5e5fe8cc8c685f140a95d78723a049172055650'
       PROOF_PAGE: 'science/DEPHASING.md'
     steps:
       - name: Check out validation helper source
