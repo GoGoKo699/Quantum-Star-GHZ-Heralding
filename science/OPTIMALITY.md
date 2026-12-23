@@ -49,7 +49,7 @@ This conclusion uses the measurement outcome only through its local corrections.
 
 ## Optimize the capped success diagonal
 
-For even $N$, set each pair's common success weight to the smaller probability of its two strings. For odd $N$, nonnegativity and the caps make $t\in I$ necessary. Fix such a $t$. If $t\geq 0$, reserve $t$ in the even entry of each pair and then fill both remaining entries up to their shared minimum. If $t<0$, reserve $-t$ in the odd entry instead. In either case the pair total is
+For even $N$, set each pair's common success weight to the smaller probability of its two strings. For odd $N$, nonnegativity and the caps make $t\in I$ necessary. Fix such a $t$. If $t\geq 0$, reserve $t$ in the even entry of each pair and then fill both remaining entries up to their shared minimum. If $t\lt 0$, reserve $-t$ in the odd entry instead. In either case the pair total is
 
 ```math
 p_e+p_{\bar e}-\lvert p_e-p_{\bar e}-t\rvert.

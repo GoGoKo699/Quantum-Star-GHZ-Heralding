@@ -2,7 +2,7 @@
 
 From one calibrated, partially entangled qubit pair per leaf, a hub can herald an exact Greenberger–Horne–Zeilinger (GHZ) state across the leaves. It performs one joint instrument and broadcasts the result. The leaves apply local unitaries.
 
-The optimal instrument depends on the number of leaves. On even stars, balancing the weights of complementary Schmidt strings achieves the maximum success probability. On odd stars, a second branch can coherently combine all strings of one parity. A median of the complementary weight differences determines how much probability to allocate to this branch.
+For exact GHZ, the optimal instrument depends on the number of leaves. On even stars, balancing the weights of complementary Schmidt strings achieves the maximum success probability. On odd stars, a second branch can coherently combine all strings of one parity. A median of the complementary weight differences determines how much probability to allocate to this branch.
 
 For three identical links with smaller Schmidt probability $q$, the exact optimum is
 
@@ -14,6 +14,8 @@ Standard GHZ-basis swapping followed by optimal branchwise concentration gives $
 
 When the hub has one or two broadcast bits, the best probabilities at $q=0.4$ are $0.1152$ and $0.3456$. With four accepted labels and a separate failure word, a rotated instrument achieves $0.45959386$, above the complementary-basis optimum $0.44434286$. Four bits are necessary and sufficient to reach $0.800$ in the one-way model. [Broadcast budgets](science/COMMUNICATION.md)
 
+**How often can the hub accept under dephasing?** At the same three-link calibration, add independent phase flips of probability 0.1. Require mean GHZ fidelity of at least 0.75275 across accepted trials, with unrestricted broadcast. A hub designed to give perfect GHZ whenever the noise is switched off can accept at most **75.09%** of trials. Allowing a small amplitude imbalance raises the optimum to **83.69%**. Both percentages are rounded. The exact [rate and fidelity tradeoff](science/DEPHASING.md) covers arbitrary correlated dephasing in the Schmidt basis. It reduces optimization over all hub instruments and local corrections to a finite semidefinite program. For independent phase flips, [even stars have a closed formula](science/TRADEOFF.md).
+
 | Read for | Start here |
 | --- | --- |
 | Inputs, operations and success criterion | [Star model](science/MODEL.md) |
@@ -21,6 +23,8 @@ When the hub has one or two broadcast bits, the best probabilities at $q=0.4$ ar
 | Hub filters, broadcast and corrections | [Implementation](science/IMPLEMENTATION.md) |
 | Exact low-bit optima and bounds with four accepted labels | [Broadcast budgets](science/COMMUNICATION.md) |
 | Honeycomb threshold and local fusion | [Network application](science/NETWORK.md) |
+| Optimal heralding at a target fidelity | [Dephasing theorem](science/DEPHASING.md) |
+| Even-star formula and three-link certificates | [Noisy examples](science/TRADEOFF.md) |
 | Phase errors, filter tolerances and herald loss | [Robustness](science/ROBUSTNESS.md) |
 | Prior swapping and percolation protocols | [Related work](references/RELATED.md) |
 | Reproduce finite checks | [Verification](verification/README.md) |

@@ -1,6 +1,6 @@
 # Project understanding map
 
-The 30 milestones follow the science from independent qubit pairs to the success law, broadcast budgets and the honeycomb application. Twelve background milestones build the operating model from its individual quantum objects. Eighteen narrative milestones cover the diagonal constraint, a constructive measurement, the exact three-leaf consequences and the network interpretation.
+The 30 milestones follow the science from independent qubit pairs to the success law, broadcast budgets, the honeycomb application and the rate attainable under dephasing. Twelve background milestones build the operating model from its individual quantum objects. Eighteen narrative milestones cover the diagonal constraint, a constructive measurement, the three-leaf consequences, the network interpretation and the noisy optimization.
 
 Use the [Watrous bridge](WATROUS_BRIDGE.md) to locate sections in the educational anchor and follow a complete example. The scientific sources carry the full arguments. A target marks what the reader should be able to explain after studying that milestone.
 
@@ -10,7 +10,7 @@ Use the [Watrous bridge](WATROUS_BRIDGE.md) to locate sections in the educationa
 | Background | [M06](#m06-the-ghz-target)–[M12](#m12-the-one-way-star-task) | The exact target, measurement records and scope define the success objective |
 | Narrative | [M13](#m13-the-complementary-cat-branches)–[M20](#m20-the-clipped-median) | Complementary-pair budgets give the even and odd optima |
 | Narrative | [M21](#m21-coherent-probability-allocation)–[M27](#m27-the-weakest-link-cut) | The hub instrument attains the formula, and counting broadcast labels constrains the success probability |
-| Narrative | [M28](#m28-independent-star-occupations)–[M30](#m30-the-complete-scientific-story) | The local gain shifts a lattice threshold under the specified model |
+| Narrative | [M28](#m28-independent-star-occupations)–[M30](#m30-optimal-heralding-under-dephasing) | Separate the ideal lattice threshold from the optimal acceptance probability at a target fidelity |
 
 ## Phase I · Background and preliminaries
 
@@ -228,7 +228,7 @@ Use the [Watrous bridge](WATROUS_BRIDGE.md) to locate sections in the educationa
 
 **Dependencies and story role.** M14 and M17. Links the converse to a construction.
 
-**Conceptual connection.** Balanced cats realize the symmetric part and locally rotated GHZ states span the uniform chosen parity contribution.
+**Conceptual connection.** Balanced cats realize the symmetric part and a rotated GHZ state realizes each uniform parity contribution. This same finite list describes the test kets needed under dephasing. The prepared amplitudes can now differ from the test amplitudes.
 
 **Sources.** [Optimality](../science/OPTIMALITY.md) · [Implementation](../science/IMPLEMENTATION.md)
 
@@ -364,14 +364,14 @@ Use the [Watrous bridge](WATROUS_BRIDGE.md) to locate sections in the educationa
 
 **Sources.** [Network](../science/NETWORK.md) · [Robustness](../science/ROBUSTNESS.md)
 
-### M30 The complete scientific story
+### M30 Optimal heralding under dephasing
 
-**Central question.** Which parts of the result survive as the physical model changes?
+**Central question.** How often can a hub accept while the corrected ensemble meets a prescribed fidelity?
 
-**Understanding target.** Summarize the exact even and odd optima, reconstruct how the hub attains them, and distinguish finite-star optimality, broadcast-limited heralding, the lattice protocol threshold and noisy-output guarantees.
+**Understanding target.** Split the input amplitudes according to the diagonal of the test ket. Explain why the split preserves the acceptance probability and can only improve the overlap. Derive the even-star amplitude ratio, then use the three-link example to distinguish the linear program from the semidefinite program.
 
-**Dependencies and story role.** M12, M16, M20, M24 and M27–M29. Integrates the full contribution.
+**Dependencies and story role.** M07–M10, M16–M18, M24 and M26–M29. The calibrated star now has unobserved dephasing, unrestricted broadcast and one fidelity requirement pooled over accepted labels.
 
-**Conceptual connection.** The input marginal constrains every success. Orthogonal local GHZ columns determine what its diagonal can spend. The same argument guides the constructive instrument and tells where its assumptions matter.
+**Conceptual connection.** A perfectly balanced cat maximizes fidelity on one pair. Keeping more of the larger amplitude can instead maximize the number of usable trials. The resulting rate cannot be used as an occupation probability for a network that needs exact GHZ states.
 
-**Sources.** [Model](../science/MODEL.md) · [Optimality](../science/OPTIMALITY.md) · [Implementation](../science/IMPLEMENTATION.md) · [Broadcast budgets](../science/COMMUNICATION.md) · [Network](../science/NETWORK.md) · [Robustness](../science/ROBUSTNESS.md) · [Verification](../verification/README.md)
+**Sources.** [Watrous bridge](WATROUS_BRIDGE.md#the-same-links-under-phase-flips) · [Dephasing theorem](../science/DEPHASING.md) · [Worked examples](../science/TRADEOFF.md) · [Verification](../verification/README.md#heralding-under-dephasing)
