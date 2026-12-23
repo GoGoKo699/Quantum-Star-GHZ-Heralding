@@ -73,7 +73,7 @@ Consider one accepted label. Its inverse correction maps GHZ to a test ket with 
 Decompose $`a=\sum_g\theta_g g`$ with nonnegative weights summing to one. For $`a_x\gt0`$, split the input amplitudes into
 
 ```math
-(\psi_g)_x=\sqrt{\frac{\theta_g g_x}{a_x}}\,\psi_x.
+(\psi_g)_x=\frac{\sqrt{\theta_g g_x}}{\sqrt{a_x}}\,\psi_x.
 ```
 
 The squared moduli sum to the old population at every such string. They also satisfy
