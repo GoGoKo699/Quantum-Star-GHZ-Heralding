@@ -29,7 +29,7 @@ Assign value zero to a generator containing a zero-weight string. Summing the la
 
 For three links with the same $`0\lt q\lt 1/2`$, put $`a_j=(1-q)^{3-j}q^j`$ for the weight of one string with Hamming weight $`j`$. Set $`K=a_0a_3=a_1a_2`$. The middle complementary pairs have a smaller sum $`a_1+a_2=q(1-q)\le a_0+a_3`$ and therefore give the largest complementary cap $`2K/(a_1+a_2)`$. The two parity caps are $`4K/(3a_1+a_3)`$ and $`4K/(a_0+3a_2)`$. The respective denominators exceed or equal $`2(a_1+a_2)`$ by $`q(1-2q)^2`$ and $`(1-q)(1-2q)^2`$. It follows that $`\beta=2q^2(1-q)^2`$.
 
-The three middle pairs have disjoint support. A hub can use one individually maximal rank-one effect on each selected pair, with its leftover effect as failure. The leaf-cut bound $`P\le 2q<1`$ requires a positive-probability failure word. A worst-case budget $`c`$ gives at most $`2^c-1`$ accepted words. For $`c=1,2`$, the number fits on the three pairs, so the optimum is
+The three middle pairs have disjoint support. A hub can use one individually maximal rank-one effect on each selected pair, with its leftover effect as failure. The leaf-cut bound $`P\le 2q\lt 1`$ requires a positive-probability failure word. A worst-case budget $`c`$ gives at most $`2^c-1`$ accepted words. For $`c=1,2`$, the number fits on the three pairs, so the optimum is
 
 ```math
 P_c(q)=(2^c-1)\,2q^2(1-q)^2,\qquad c=1,2.
@@ -52,7 +52,7 @@ To characterize such a state, write the two orthonormal columns at leaf $`i`$ as
 Consider any two such kets. The magnitudes of their unwhitened overlaps on the two weight sectors are equal. For equal two-index supports, the common phase and opposite signs imply this by conjugation. If their supports intersect at a single index, equality follows from equal complementary moduli there. The overlaps both vanish on disjoint supports. Whitening scales the sector overlaps by $`1/a_1`$ and $`1/a_2`$, respectively. These scales differ, so two whitened kets can be orthogonal only if their weight-one parts are orthogonal. Four nonzero mutually orthogonal weight-one vectors cannot fit in a three-dimensional space. The four-label feasible set is compact because the weights and local unitaries range over compact sets and the operator constraint is closed. Its maximum therefore satisfies
 
 ```math
-\frac{22979693}{50000000}\ \le P_{M_{\mathrm{acc}}=4}(2/5)<\frac{288}{625}=0.4608.
+\frac{22979693}{50000000}\ \le P_{M_{\mathrm{acc}}=4}(2/5)\lt \frac{288}{625}=0.4608.
 ```
 
 Four accepted words and one failure word fit in three bits. A three-bit code can use as many as seven accepted words. The exact four-label value and the full three-bit optimum remain open here.

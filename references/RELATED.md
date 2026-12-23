@@ -25,4 +25,10 @@ The Hughston–Jozsa–Wootters theorem explains why ensemble decompositions of 
 
 Vidal's single-copy pure-state conversion theorem gives the bound $2q_i$ across the cut between leaf $i$ and everyone else. This cut starts with Schmidt probabilities $(1-q_i,q_i)$ and ends with two equal Schmidt probabilities on success. Hence the smallest link gives the bound $2\min_i q_i$ for arbitrary network LOCC on a star. Where the explicit hub-only protocol attains it, that protocol also attains the unrestricted LOCC optimum. [Vidal](https://doi.org/10.1103/PhysRevLett.83.1046)
 
+## Heralding with imperfect links
+
+[Avis, Rozpędek and Wehner, Phys. Rev. A (2023)](https://doi.org/10.1103/PhysRevA.107.012609) analyze a central node that prepares a multipartite state locally and teleports it to the recipients. Their rate and fidelity calculations include time-dependent memory depolarization. The [dephasing theorem](../science/DEPHASING.md) instead asks for the best acceptance probability per supplied star at fixed mean fidelity over all hub instruments and unitary leaf corrections. It allows correlated dephasing in the Schmidt basis, with no memory waiting-time model.
+
+The pure-link measurements of Khanna et al. and Perseguers et al. supply the complementary-string baseline. The [phase-noise calculation](../science/ROBUSTNESS.md) evaluates selected exact preparation branches. Optimizing approximate preparation requires another step. The [amplitude split](../science/DEPHASING.md#why-arbitrary-local-corrections-cannot-improve-the-result) preserves input populations and bounds overlap yield even when the prepared state differs from the corrected GHZ test ket.
+
 [Machine-readable bibliography](references.bib)

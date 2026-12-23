@@ -6,7 +6,7 @@ The hub spends one copy of every pair and sends one herald with a correction lab
 
 ## Choose the allocation
 
-Compute the Schmidt weights $`p_x`$. For even $`N`$, use $`t=0`$. For odd $`N`$, index complementary pairs by their even strings and clamp a median of $`p_e-p_{\bar e}`$ to the interval in [the theorem](OPTIMALITY.md). Let $`a=\lvert t\rvert`$. If $`t>0`$, choose even parity. If $`t<0`$, choose odd parity. At $`t=0`$, skip the parity branch altogether.
+Compute the Schmidt weights $`p_x`$. For even $`N`$, use $`t=0`$. For odd $`N`$, index complementary pairs by their even strings and clamp a median of $`p_e-p_{\bar e}`$ to the interval in [the theorem](OPTIMALITY.md). Let $`a=\lvert t\rvert`$. If $`t>0`$, choose even parity. If $`t\lt 0`$, choose odd parity. At $`t=0`$, skip the parity branch altogether.
 
 ## Parity branch
 
